@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overscroll-behavior: none;
+    font-family: 'Courier Prime', monospace;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.ink-emoji {
+  display: inline;
+  line-height: inherit;
+  font-size: inherit;
+  filter: grayscale(0.55) contrast(1.1) opacity(0.85);
+}
+
+.overflow-clip-box {
+  overflow: hidden;
+  overflow: clip;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

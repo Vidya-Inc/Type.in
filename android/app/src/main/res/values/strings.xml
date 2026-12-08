@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">TYPE IN</string>
+    <string name="title_activity_main">TYPE IN</string>
+    <string name="package_name">in.type.app</string>
+    <string name="custom_url_scheme">in.type.app</string>
+</resources>
